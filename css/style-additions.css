@@ -1,0 +1,19 @@
+/* Project Description - fade up on page load */
+.project-description {
+  font-family: Inter, sans-serif;
+  font-size: 14px;
+  font-weight: 300;
+  line-height: 1.8;
+  letter-spacing: 0.3px;
+  color: #ccc;
+  max-width: 700px;
+  margin-bottom: 40px;
+  opacity: 0;
+  transform: translateY(20px);
+  animation: descFadeIn 0.8s ease 0.4s forwards;
+}
+
+@keyframes descFadeIn {
+  0% { opacity: 0; transform: translateY(20px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
